@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <title>Kidzon - Der Spaß-Shop ⭐⭐⭐⭐⭐</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f5f5f5;
+    }
+    header {
+      background: #ff9900;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 36px;
+    }
+    .stars {
+      font-size: 20px;
+    }
+    .container {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+      padding: 20px;
+    }
+    .product {
+      background: white;
+      border-radius: 10px;
+      padding: 15px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+    .product img {
+      width: 100%;
+      max-height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    .product button {
+      background: #ff9900;
+      border: none;
+      color: white;
+      padding: 10px 15px;
+      border-radius: 6px;
+      cursor: pointer;
+      margin-top: 10px;
+      font-size: 14px;
+    }
+    .product button:hover {
+      background: #e68900;
+    }
+    footer {
+      background: #333;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Kidzon</h1>
+  <div class="stars">⭐⭐⭐⭐⭐</div>
+  <p>Der beste Fake-Shop für Zuhause 😄</p>
+</header>
+
+<main class="container">
+
+  <div class="product">
+    <img src="https://picsum.photos/300/200?random=10" />
+    <h3>Zauber-Traenke Proben</h3>
+    <p>Preis: 12 EUR</p>
+    <button data-product="Zauber-Traenke Proben">Jetzt kaufen</button>
+  </div>
+
+  <div class="product">
+    <img src="https://picsum.photos/300/200?random=11" />
+    <h3>Roboter</h3>
+    <p>Preis: 199 EUR</p>
+    <button data-product="Roboter">Jetzt kaufen</button>
+  </div>
+
+  <div class="product">
+    <img src="https://picsum.photos/300/200?random=12" />
+    <h3>Haustier-Roboter (ROLA)</h3>
+    <p>Preis: 89 EUR</p>
+    <button data-product="Haustier-Roboter (ROLA)">Jetzt kaufen</button>
+  </div>
+
+  <div class="product">
+    <img src="https://picsum.photos/300/200?random=13" />
+    <h3>Schleich-Tiere</h3>
+    <p>Preis: 25 EUR</p>
+    <button data-product="Schleich-Tiere">Jetzt kaufen</button>
+  </div>
+
+  <div class="product">
+    <img src="https://picsum.photos/300/200?random=14" />
+    <h3>Zauberwuerfel</h3>
+    <p>Preis: 9 EUR</p>
+    <button data-product="Zauberwuerfel">Jetzt kaufen</button>
+  </div>
+
+  <div class="product">
+    <img src="https://picsum.photos/300/200?random=15" />
+    <h3>Schiess-Roboter</h3>
+    <p>Preis: 149 EUR</p>
+    <button data-product="Schiess-Roboter">Jetzt kaufen</button>
+  </div>
+
+  <div class="product">
+    <img src="https://picsum.photos/300/200?random=16" />
+    <h3>Kopfhoerer</h3>
+    <p>Preis: 39 EUR</p>
+    <button data-product="Kopfhoerer">Jetzt kaufen</button>
+  </div>
+
+  <div class="product">
+    <img src="https://picsum.photos/300/200?random=17" />
+    <h3>Locher</h3>
+    <p>Preis: 6 EUR</p>
+    <button data-product="Locher">Jetzt kaufen</button>
+  </div>
+
+  <div class="product">
+    <img src="https://picsum.photos/300/200?random=18" />
+    <h3>Tacker</h3>
+    <p>Preis: 7 EUR</p>
+    <button data-product="Tacker">Jetzt kaufen</button>
+  </div>
+
+  <div class="product">
+    <img src="https://picsum.photos/300/200?random=19" />
+    <h3>Tastatur fuers Tablet</h3>
+    <p>Preis: 29 EUR</p>
+    <button data-product="Tastatur fuers Tablet">Jetzt kaufen</button>
+  </div>
+
+</main>
+
+<footer>
+  ⚠️ Alles nur Spass - hier kann man nichts wirklich kaufen!<br>
+  Projektname: Kidzon
+</footer>
+
+<script>
+  // Eine einzige, sichere Kauf-Funktion
+  function handleBuy(product) {
+    alert(
+      'Kauf erfolgreich!\n\n' +
+      'Du hast "' + product + '" gekauft.\n' +
+      'Danke fuer deinen Einkauf bei Kidzon!\n\n' +
+      '(Alles nur Spass)'
+    );
+  }
+
+  // Buttons erst nach Laden der Seite verbinden
+  document.addEventListener('DOMContentLoaded', function () {
+    var buttons = document.querySelectorAll('button[data-product]');
+    buttons.forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        handleBuy(btn.getAttribute('data-product'));
+      });
+    });
+  });
+</script>
+
+</body>
+</html>
